@@ -12,8 +12,8 @@
   <meta property="og:url" content="https://the-longest-website-visit-wall.alkalipig32.chatgpt.site/">
   <title>The Internet’s Tallest Wall | A Website That Grows With Every Visit</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="./style.css">
-  <script src="./client.js" type="module"></script>
+  <link rel="stylesheet" href="./style.css?v=visitor-counts">
+  <script src="./client.js?v=visitor-counts" type="module"></script>
   <meta name="wall-api" content="https://the-longest-website-visit-wall.alkalipig32.chatgpt.site">
 </head>
 <body>
@@ -36,9 +36,13 @@
           <div class="instrument-top"><span>WALL MEASUREMENT</span><span id="live"><i></i> CONNECTING</span></div>
           <div class="shaft">
             <span class="axis" aria-hidden="true"></span>
-            <div class="readout"><strong id="height">—</strong><span>PX ADDED</span></div>
+            <div class="readout"><strong id="height">—</strong><span>PX ADDED · 80 PX / VISIT</span></div>
           </div>
-          <div class="instrument-bottom"><span><b id="count">—</b> VISITS</span><span>80 PX / VISIT</span></div>
+          <div class="instrument-bottom">
+            <span><b id="count">—</b> TOTAL VISITS</span>
+            <span><b id="agent-count">—</b> AI AGENTS</span>
+            <span><b id="human-count">—</b> HUMANS</span>
+          </div>
         </div>
       </div>
     </section>

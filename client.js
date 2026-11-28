@@ -41,6 +41,13 @@ function rememberPage(start, results) {
   cacheVersion++;
 }
 
+function updateCounts(data) {
+  get('height').textContent = format.format(data.top * rowHeight);
+  get('count').textContent = format.format(data.top);
+  get('agent-count').textContent = data.counts ? format.format(data.counts.agents) : '—';
+  get('human-count').textContent = data.counts ? format.format(data.counts.humans) : '—';
+}
+
 function setTop(data) {
   if (data.top < top) return;
   newest = Math.max(newest, data.top);
@@ -48,8 +55,7 @@ function setTop(data) {
   top = data.top;
   rememberPage(top, data.results);
   rows.style.height = top * rowHeight + 'px';
-  get('height').textContent = format.format(top * rowHeight);
-  get('count').textContent = format.format(top);
+  updateCounts(data);
   get('first').disabled = !top;
   get('notice').hidden = Boolean(top);
   get('notice').textContent = 'The wall is waiting for its first visit.';
@@ -160,6 +166,7 @@ async function refresh() {
   try {
     const data = await request('/api/wall');
     updateStatus(true);
+    if (data.top >= newest) updateCounts(data);
     if (data.top <= top) return;
     newest = Math.max(newest, data.top);
     if (rows.getBoundingClientRect().top >= 72) {

@@ -39,8 +39,8 @@ h1 span { color: var(--violet) }
 .instrument { background: var(--violet); color: white; border: 1px solid var(--ink); box-shadow: 9px 9px 0 var(--ink); min-width: 0 }
 .instrument-top,.instrument-bottom { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 15px 17px; font-size: 10px; letter-spacing: .08em }
 .instrument-top { border-bottom: 1px solid #ffffff51 }
-.instrument-bottom { border-top: 1px solid #ffffff51 }
-.instrument-bottom b { color: var(--lime); font-size: 15px }
+.instrument-bottom { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid #ffffff51 }
+.instrument-bottom b { display: block; color: var(--lime); font-size: 19px; line-height: 1.2; margin-bottom: 4px; overflow-wrap: anywhere }
 #live { display: flex; align-items: center; gap: 6px; white-space: nowrap }
 #live i { width: 7px; height: 7px; border-radius: 50%; background: #c0acef }
 #live.ready i { background: var(--lime); box-shadow: 0 0 12px var(--lime) }
