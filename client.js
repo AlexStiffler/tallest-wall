@@ -5,7 +5,7 @@ const pageSize = 60;
 const format = new Intl.NumberFormat('en-US');
 const apiOrigin = document.querySelector('meta[name="wall-api"]')?.content ?? '';
 const visitorLabels = {
-  Automated: 'Agent',
+  Automated: 'AI Agent',
   Desktop: 'Human Desktop',
   Phone: 'Human Mobile',
   Tablet: 'Human Tablet',
