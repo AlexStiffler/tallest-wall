@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#dfff58">
+  <meta name="description" content="How tall can a website get? Visit The Internet’s Tallest Wall and add 80 pixels to a live wall that grows with every visit.">
+  <link rel="canonical" href="https://the-longest-website-visit-wall.alkalipig32.chatgpt.site/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Internet’s Tallest Wall">
+  <meta property="og:description" content="How tall can a website get? Your visit adds 80 pixels to a wall that never stops growing.">
+  <meta property="og:url" content="https://the-longest-website-visit-wall.alkalipig32.chatgpt.site/">
+  <title>The Internet’s Tallest Wall | A Website That Grows With Every Visit</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./client.js" type="module"></script>
+  <meta name="wall-api" content="https://the-longest-website-visit-wall.alkalipig32.chatgpt.site">
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true">↕</span> THE INTERNET’S TALLEST WALL</a>
+      <button class="share" id="share" type="button">Copy link <span aria-hidden="true">↗</span></button>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="label"><span class="dot"></span> A LIVING INTERNET MONUMENT</p>
+          <h1 id="title">The Internet’s<br>Tallest Wall<span>.</span></h1>
+          <p class="intro">Every time someone opens this page, the wall grows by one row. You just added to it.</p>
+          <a class="button" href="#wall">Explore the wall <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="instrument" aria-label="Current wall measurements">
+          <div class="instrument-top"><span>WALL MEASUREMENT</span><span id="live"><i></i> CONNECTING</span></div>
+          <div class="shaft">
+            <span class="axis" aria-hidden="true"></span>
+            <div class="readout"><strong id="height">—</strong><span>PX ADDED</span></div>
+          </div>
+          <div class="instrument-bottom"><span><b id="count">—</b> VISITS</span><span>80 PX / VISIT</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap wall" id="wall" aria-labelledby="wall-title">
+      <div class="wall-head">
+        <div><p class="label"><span class="dot"></span> THE VISITOR LOG</p><h2 id="wall-title">The wall</h2></div>
+        <button id="first" class="secondary" type="button" disabled>Jump to first visit <span aria-hidden="true">↓</span></button>
+      </div>
+      <p class="privacy">Each row records the time of arrival and device type. Full IP addresses are never stored.</p>
+      <div class="columns"><span>VISIT</span><span>ARRIVAL / UTC</span><span>DEVICE</span></div>
+      <p class="notice" id="notice" role="status">Connecting to the wall…</p>
+      <button type="button" class="secondary" id="retry" hidden>Retry connection</button>
+      <div id="rows" aria-label="Visitor log"></div>
+      <div class="floor"><span>↳ GROUND LEVEL</span><a href="#top">Back to top ↑</a></div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <span>THE INTERNET’S TALLEST WALL</span>
+    <a href="https://akhilsharma.co/">akhilsharma.co ↗</a>
+    <span id="your-visit"></span>
+  </footer>
+  <button id="latest" type="button" hidden></button>
+  <span id="share-status" class="sr-only" role="status"></span>
+</body>
+</html>
