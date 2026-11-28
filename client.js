@@ -4,6 +4,13 @@ const rowHeight = 80;
 const pageSize = 60;
 const format = new Intl.NumberFormat('en-US');
 const apiOrigin = document.querySelector('meta[name="wall-api"]')?.content ?? '';
+const visitorLabels = {
+  Automated: 'Agent',
+  Desktop: 'Human Desktop',
+  Phone: 'Human Mobile',
+  Tablet: 'Human Tablet',
+  Unknown: 'Device Unknown'
+};
 const pages = new Map();
 const pending = new Set();
 let top = 0;
@@ -73,7 +80,7 @@ function visitRow(visit, id) {
     const hour = document.createElement('small');
     hour.textContent = visit.stamp.slice(11, 19) + ' UTC';
     time.append(hour);
-    device.textContent = visit.device;
+    device.textContent = visitorLabels[visit.device] ?? visitorLabels.Unknown;
   } else {
     time.textContent = 'Loading…';
   }
